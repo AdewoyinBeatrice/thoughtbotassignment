@@ -1,0 +1,219 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #201313;
+  margin-left: 720px;
+  margin-right: 750px;
+}
+
+#nav{
+  text-align: center;
+  margin: 0 auto;
+}
+
+#Services{
+  background-color: transparent;
+  border: none;
+  color: white;
+  text-decoration: none;
+  margin-top: 30px;
+  margin: 20px auto;
+  font-size: 22px;
+}
+
+#Services:hover{
+  color: #ffc726;
+  text-decoration: underline;
+}
+
+#blog-header{
+  color: white;
+  margin: o auto;
+  margin-top: 105px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 45px;
+}
+
+#text{
+  color: white;
+  margin: 0 auto;
+  font-size: 28px;
+}
+#type{
+  color: #ffe7a3;
+}
+#type:hover{
+  color: #ffc726;
+}
+
+#line{
+  border: 0.2px solid #7b6e68;
+  margin: 0 auto;
+  margin-top: 14px;
+}
+
+#button{
+  background-color: #201313;
+  margin-top: 10px;
+  margin-right: 15px ;
+  margin-bottom: 10px;
+  border: 1.33px solid white;
+  border-color: white;
+  border-radius: 70px;
+  padding-inline: 20px;
+  padding: 10.8px 16px;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: -0.16px;
+  line-height: 1;
+  height: auto;
+  font-size: 16px;
+  display: inline-block;
+  text-wrap: wrap;
+  font-family: "Jet Brains", "Monaco", "Consolas", "Lucida Console", monospace;
+  width: auto;
+  vertical-align: baseline;
+}
+#button:hover{
+  color: black;
+  background-color: #ffe7a3;
+}
+#button:active{
+  background-color: #ffc726;
+}
+
+#morelink{
+  color: white;
+  font-size: 16px;
+  line-height: 1;
+  padding: 8px 4.8px 8px 4px;
+
+}
+  #morelink:hover{
+    color: #ffc726;
+    text-decoration: none;
+
+  }
+
+  .main-content {
+  margin-top: 12px;
+  color: white;
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.blog-hero {
+  margin-bottom: 40px;
+  color: white;
+}
+
+.blog-hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.blog-hero p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Posts list */
+.posts-list {
+  list-style: none;
+}
+
+.post-item {
+  margin-bottom: 40px;
+}
+
+.post-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #eae6e4;
+  text-decoration: none;
+  line-height: 1.5;
+  font-size: 40px;
+  font-family: "Cosmica", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.post-title:hover{
+  color: #ffc726;
+
+}
+
+.post-excerpt {
+  color: white;
+  margin-bottom: 10px;
+  max-width: 800px;
+  font-size: 1.6rem;
+  font-family: "PPMori", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+.post-meta {
+  font-size: 14.08px;
+  letter-spacing: 0.96px;
+  line-height: 1.5;
+  font-weight: 700;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+  text-transform: uppercase;
+  color: #888;
+  text-transform: uppercase;
+}
+.author{
+  text-decoration: none;
+  color: #ffe7a3;
+}
+.author:hover{
+  color: #ffc726;
+}
+
+.tag{
+  color: white;
+  text-decoration: none;
+  margin-right: 5px;
+  font-family: "PPMori", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  text-transform: uppercase;
+}
+.tag:hover{
+  color: #ffc726;
+}
+
+/* Filters */
+.filters {
+  margin-bottom: 30px;
+}
+
+.filters a {
+  margin-right: 15px;
+  color: #0070f3;
+  font-weight: bold;
+}
+
+.filters a:hover {
+  text-decoration: underline;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 100px;
+  margin-bottom: 50px;
+  font-size: 20px;
+}
+
+.pagination a {
+  margin: 0 10px;
+  color: white;
+}
+
+.pagination a:hover{
+  color: #ffc726;
+}
