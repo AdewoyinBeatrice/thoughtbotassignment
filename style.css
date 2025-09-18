@@ -6,9 +6,13 @@
 
 body{
   background-color: #201313;
-  margin-left: 720px;
-  margin-right: 750px;
+  margin: 0 auto;
+  margin-left: 300px;
+  
+  max-width: 850px;
+  text-align: start;
 }
+
 
 #nav{
   text-align: center;
@@ -22,7 +26,7 @@ body{
   text-decoration: none;
   margin-top: 30px;
   margin: 20px auto;
-  font-size: 22px;
+  font-size: 10px;
 }
 
 #Services:hover{
@@ -103,7 +107,7 @@ body{
   .main-content {
   margin-top: 12px;
   color: white;
-  max-width: 960px;
+  max-width: 800px;
   margin: 40px auto;
   padding: 0 20px;
 }
@@ -134,11 +138,11 @@ body{
 }
 
 .post-title {
-  font-size: 24px;
+  font-size: 22px;
   margin-bottom: 10px;
   color: #eae6e4;
   text-decoration: none;
-  line-height: 1.5;
+  line-height: 1.1;
   font-size: 40px;
   font-family: "Cosmica", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 }
@@ -151,7 +155,7 @@ body{
   color: white;
   margin-bottom: 10px;
   max-width: 800px;
-  font-size: 1.6rem;
+  font-size: 1.4rem;
   font-family: "PPMori", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 }
 
@@ -216,4 +220,10 @@ body{
 
 .pagination a:hover{
   color: #ffc726;
+}
+
+.align{
+  text-align: start;
+  margin: 0 auto;
+  max-width: 800px;
 }
